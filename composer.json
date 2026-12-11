@@ -1,0 +1,50 @@
+{
+    "name": "myflash-project/label-kit",
+    "description": "Framework-agnostic A4 label sheet layout, SVG preview, and PDF renderer for PHP.",
+    "keywords": [
+        "label",
+        "sticker",
+        "a4",
+        "pdf",
+        "barcode",
+        "qr"
+    ],
+    "license": "MIT",
+    "type": "library",
+    "homepage": "https://github.com/MyFlash-Project/label-kit",
+    "support": {
+        "issues": "https://github.com/MyFlash-Project/label-kit/issues",
+        "source": "https://github.com/MyFlash-Project/label-kit"
+    },
+    "authors": [
+        {
+            "name": "MyFlash",
+            "homepage": "https://myflash.co.id"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "myflash-project/barcode-kit": "^0.1",
+        "tecnickcom/tcpdf": "^6.7"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.0",
+        "phpunit/phpunit": "^11.0|^12.0",
+        "smalot/pdfparser": "^2.14"
+    },
+    "autoload": {
+        "psr-4": {
+            "MyFlash\\LabelKit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MyFlash\\LabelKit\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
